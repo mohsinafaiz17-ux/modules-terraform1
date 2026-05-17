@@ -1,5 +1,5 @@
 provider "aws" {
-  region = "us-east-1"
+  region = "ap-south-1"
 }
 
 module "ec2_dev" {
@@ -8,4 +8,5 @@ module "ec2_dev" {
   ami_id        = var.ami_id
   instance_type = var.instance_type
   name           = var.name
+  subnet_id     = var.subnet_id
 }
